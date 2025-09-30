@@ -1,0 +1,30 @@
+# 📖 MongoDB Practice Scripts
+
+This project contains a collection of scripts demonstrating how to use **MongoDB** for:
+
+- Basic queries
+- Projections
+- Pagination
+- Aggregation pipelines
+- Indexing
+- Bulk inserts
+
+---
+
+## ⚙️ Requirements
+
+Make sure you have these installed:
+
+- [Node.js](https://nodejs.org/) v16+
+- [MongoDB](https://www.mongodb.com/try/download/community) (local or Atlas)
+- [MongoDB Compass](https://www.mongodb.com/try/download/compass) (optional GUI)
+
+---
+
+## 📦 Installation
+
+1. Clone this repository:
+   ```bash
+   git clone https://github.com/your-username/mongodb-practice.git
+   cd mongodb-practice
+   ```
